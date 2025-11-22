@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calendrier Scolaire 2025-2026 - Lycée d'Excellence d'Essassa</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background: linear-gradient(135deg, #003087 0%, #00205B 100%); color: #fff; line-height: 1.6; min-height: 100vh; }
+        header { background: linear-gradient(135deg, #009045 0%, #007033 100%); padding: 2rem 1.5rem; text-align: center; box-shadow: 0 4px 15px rgba(0,0,0,0.3); }
+        .logo-container { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 20px; margin-bottom: 1rem; }
+        .logo-img { 
+            width: 110px; height: 110px; border-radius: 50%; border: 5px solid #FFD100; 
+            box-shadow: 0 0 20px rgba(255,209,0,0.6); object-fit: contain; background: white; 
+        }
+        h1 { font-size: 2.2rem; margin-bottom: 0.5rem; text-shadow: 0 2px 4px rgba(0,0,0,0.4); }
+        .subtitle { font-size: 1.15rem; color: #FFD100; font-weight: 600; }
+        .container { max-width: 1200px; margin: 2rem auto; padding: 0 1.5rem; }
+        .intro { background: rgba(255,255,255,0.97); padding: 1.8rem; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.15); margin-bottom: 2rem; text-align: center; color: #003087; border-left: 8px solid #FFD100; }
+        .calendar-nav { display: flex; justify-content: center; flex-wrap: wrap; gap: 12px; margin-bottom: 2rem; }
+        .nav-btn { background: #FFD100; color: #003087; border: none; padding: 0.9rem 1.8rem; border-radius: 30px; cursor: pointer; font-weight: 700; box-shadow: 0 3px 8px rgba(0,0,0,0.2); transition: all 0.3s; }
+        .nav-btn:hover { background: #009045; color: white; transform: translateY(-3px); box-shadow: 0 6px 15px rgba(0,144,69,0.4); }
+        .calendar-section { background: rgba(255,255,255,0.97); border-radius: 12px; padding: 2rem; box-shadow: 0 4px 20px rgba(0,0,0,0.12); margin-bottom: 2rem; display: none; border-top: 6px solid #009045; }
+        .calendar-section.active { display: block; animation: fadeIn 0.6s ease; }
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+        h2 { color: #003087; margin-bottom: 1.5rem; padding-bottom: 0.7rem; border-bottom: 3px solid #FFD100; font-size: 1.8rem; }
+        .calendar-table { width: 100%; border-collapse: collapse; font-size: 1rem; }
+        .calendar-table th { background: linear-gradient(90deg, #003087, #005EB8); color: white; padding: 1.2rem; text-align: left; }
+        .calendar-table td { padding: 1rem; border-bottom: 1px solid #ddd; }
+        .calendar-table tr:nth-child(even) { background-color: #f8fcef; }
+        .calendar-table tr:hover { background-color: #e6f7ff; }
+        .event-date { font-weight: 700; color: #003087; min-width: 150px; }
+        .holiday { background-color: #fff8e6 !important; }
+        .holiday .event-date { color: #e67e22; }
+        .exam { background-color: #f3e8ff !important; }
+        .exam .event-date { color: #8e44ad; }
+        .break { background-color: #e8f5e8 !important; }
+        .break .event-date { color: #009045; font-weight: 800; }
+        .download-section { text-align: center; margin-top: 3rem; padding: 3rem 2rem; background: linear-gradient(135deg, #003087 0%, #005EB8 100%); border-radius: 15px; box-shadow: 0 8px 25px rgba(0,0,0,0.3); color: white; }
+        .download-btn { display: inline-flex; align-items: center; background: #FFD100; color: #003087; padding: 1.2rem 3rem; border-radius: 50px; font-weight: 800; font-size: 1.1rem; text-decoration: none; box-shadow: 0 6px 15px rgba(255,209,0,0.5); transition: all 0.3s; }
+        .download-btn:hover { background: white; transform: translateY(-4px); }
+        footer { text-align: center; padding: 2.5rem; background: #003087; color: #FFD100; margin-top: 3rem; font-weight: 600; }
+        @media (max-width: 768px) { h1 { font-size: 1.8rem; } .logo-img { width: 90px; height: 90px; } }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+
+            <!-- ★★★ ICI : TON LOGO LOCAL ★★★ -->
+            <!-- Mets ton image dans le même dossier que ce fichier HTML -->
+            <!-- et renomme-la "logo.png" (ou change le nom ci-dessous) -->
+            <img src="img/essassa.jpg" alt="Lycée d'Excellence d'Essassa" class="logo-img">
+            <!-- Exemples si ton logo a un autre nom ou est dans un sous-dossier :
+                 <img src="mon-logo-essassa.jpg" ...>
+                 <img src="images/logo-essassa.png" ...> (crée un dossier "images")
+            -->
+
+            <div>
+                <h1>Lycée d'Excellence d'Essassa</h1>
+                <p class="subtitle">Discipline - Rigueur - Excellence</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Le reste de ton code (intro, navigation, sections, etc.) reste identique -->
+    <div class="container">
+        <div class="intro">
+            <p>Bienvenue sur le calendrier scolaire officiel 2025-2026 du <strong>Lycée d'Excellence d'Essassa</strong>.<br>
+            Consultez les dates importantes de l’année en cliquant sur les onglets ci-dessous.</p>
+        </div>
+
+        <div class="calendar-nav">
+            <button class="nav-btn" onclick="showCalendar('rentree')">Rentrée Scolaire</button>
+            <button class="nav-btn" onclick="showCalendar('trimestre1')">1er Trimestre</button>
+            <button class="nav-btn" onclick="showCalendar('trimestre2')">2ème Trimestre</button>
+            <button class="nav-btn" onclick="showCalendar('trimestre3')">3ème Trimestre</button>
+            <button class="nav-btn" onclick="showCalendar('examens')">Examens & Fin d'Année</button>
+        </div>
+
+        <!-- Tes sections de calendrier (à remettre complètes comme avant) -->
+        <div id="rentree" class="calendar-section active">
+            <h2>Rentrée Scolaire 2025-2026</h2>
+            <table class="calendar-table">
+                <tr><th>Date</th><th>Événement</th></tr>
+                <tr><td class="event-date">Lundi 25 août 2025</td><td>Rentrée administrative</td></tr>
+                <tr><td class="event-date">Lundi 1er septembre 2025</td><td>Rentrée des classes</td></tr>
+                <!-- etc. -->
+            </table>
+        </div>
+
+        <!-- Ajoute ici tes autres sections (trimestre1, trimestre2, etc.) -->
+
+        <div class="download-section">
+            <h2>Télécharger le calendrier complet</h2>
+            <p>Téléchargez la version officielle au format PDF</p>
+            <a href="pdf/calendrier.pdf" class="download-btn">📥 Télécharger le PDF</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Lycée d'Excellence d'Essassa - République Gabonaise</p>
+        <p>Discipline • Rigueur • Excellence</p>
+        <p>© 2025-2026 – Tous droits réservés</p>
+    </footer>
+
+    <script>
+        function showCalendar(sectionId) {
+            document.querySelectorAll('.calendar-section').forEach(s => s.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+        }
+    </script>
+</body>
+</html>

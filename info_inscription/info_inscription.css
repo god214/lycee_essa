@@ -1,0 +1,118 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #003087 0%, #00205B 100%);
+  color: #333;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(135deg, #009045 0%, #00733E 100%);
+  color: white;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.logo {
+  width: 120px;
+  height: auto;
+  display: block;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  border: 5px solid #FFD100;
+  box-shadow: 0 0 20px rgba(255, 209, 0, 0.6);
+  background: white;
+  padding: 8px;
+  object-fit: contain; /* évite la déformation du logo */
+}
+
+header h1 {
+  font-size: 2rem;
+  margin: 0.5rem 0;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.4);
+  color: #FFD100;
+}
+
+main {
+  max-width: 950px;
+  margin: 2.5rem auto;
+  padding: 2.5rem;
+  background-color: rgba(255, 255, 255, 0.97);
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border-top: 6px solid #009045;
+  border-left: 6px solid #FFD100;
+}
+
+h2 {
+  color: #003087;
+  margin: 2rem 0 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 3px solid #FFD100;
+  font-size: 1.6rem;
+  position: relative;
+}
+
+/* Remplace les émojis 🔹 par un vrai symbole stylisé en vert */
+h2::before {
+  content: "◆ ";
+  color: #009045;
+  font-weight: bold;
+  font-size: 1.2em;
+}
+
+p {
+  line-height: 1.7;
+  margin-bottom: 1.2rem;
+  color: #333;
+}
+
+ul {
+  padding-left: 1.8rem;
+  margin-bottom: 1.5rem;
+}
+
+ul li {
+  margin-bottom: 0.7rem;
+  line-height: 1.6;
+}
+
+ul li::marker {
+  color: #009045;
+  font-weight: bold;
+}
+
+strong {
+  color: #003087;
+}
+
+footer {
+  text-align: center;
+  padding: 2rem;
+  background-color: #003087;
+  color: #FFD100;
+  font-weight: 600;
+  font-size: 1rem;
+  margin-top: 3rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.7rem;
+  }
+  .logo {
+    width: 100px;
+  }
+  main {
+    margin: 1.5rem 1rem;
+    padding: 2rem;
+    border-left: none;        /* évite un bord trop large sur mobile */
+    border-top-width: 8px;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+}

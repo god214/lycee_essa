@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Résultats des Examens Blancs - Lycée d'Excellence Essassa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            /* REMPLACEZ 'chemin/vers/votre-logo.png' PAR LE VRAI CHEMIN DE VOTRE LOGO */
+            background: linear-gradient(rgba(0, 48, 135, 0.85), rgba(0, 32, 91, 0.85)), 
+                        url('img/essassa.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 3rem 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .logo {
+            margin-bottom: 2rem;
+        }
+
+        .logo h1 {
+            font-size: 2.5rem;
+            font-weight: 900;
+            margin-bottom: 0.5rem;
+            color: #FFD100;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+
+        .logo p {
+            font-size: 1.2rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            color: #FFD100;
+        }
+
+        .description {
+            margin-bottom: 3rem;
+            line-height: 1.6;
+        }
+
+        .description h2 {
+            font-size: 1.8rem;
+            margin-bottom: 1rem;
+            color: #FFD100;
+        }
+
+        .description p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .buttons-container {
+            display: flex;
+            flex-direction: column;
+            gap: 1.5rem;
+        }
+
+        .exam-btn {
+            background: linear-gradient(135deg, #009045 0%, #00733E 100%);
+            color: white;
+            border: none;
+            padding: 1.5rem 2rem;
+            border-radius: 15px;
+            font-size: 1.3rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .exam-btn:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+            transition: 0.5s;
+        }
+
+        .exam-btn:hover:before {
+            left: 100%;
+        }
+
+        .exam-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+            background: linear-gradient(135deg, #00a852 0%, #008542 100%);
+        }
+
+        .exam-btn:active {
+            transform: translateY(-2px);
+        }
+
+        .exam-btn i {
+            font-size: 1.5rem;
+        }
+
+        .btn-bac {
+            background: linear-gradient(135deg, #FFD100 0%, #e6b800 100%);
+            color: #003087;
+        }
+
+        .btn-bac:hover {
+            background: linear-gradient(135deg, #ffda33 0%, #f0c200 100%);
+        }
+
+        .btn-bepc {
+            background: linear-gradient(135deg, #003087 0%, #00205B 100%);
+            color: white;
+        }
+
+        .btn-bepc:hover {
+            background: linear-gradient(135deg, #0040a8 0%, #002870 100%);
+        }
+
+        .back-btn {
+            margin-top: 2rem;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            padding: 0.8rem 1.5rem;
+            border-radius: 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .back-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+
+        .footer {
+            margin-top: 3rem;
+            font-size: 0.9rem;
+            opacity: 0.7;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 2rem 1.5rem;
+            }
+            
+            .logo h1 {
+                font-size: 2rem;
+            }
+            
+            .description h2 {
+                font-size: 1.5rem;
+            }
+            
+            .exam-btn {
+                padding: 1.2rem 1.5rem;
+                font-size: 1.1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 1rem;
+            }
+            
+            .container {
+                padding: 1.5rem 1rem;
+            }
+            
+            .logo h1 {
+                font-size: 1.8rem;
+            }
+            
+            .exam-btn {
+                padding: 1rem 1.2rem;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <h1>Lycée d'Excellence Essassa</h1>
+            <p>DISCIPLINE - RIGUEUR - EXCELLENCE</p>
+        </div>
+        
+        <div class="description">
+            <h2>Résultats des Examens Blancs</h2>
+            <p>Sélectionnez votre niveau pour consulter vos résultats</p>
+        </div>
+        
+        <div class="buttons-container">
+            <button class="exam-btn btn-bac" onclick="window.location.href='resultats_bac.html'">
+                <i class="fas fa-graduation-cap"></i>
+                Résultat au Bac Blanc
+            </button>
+            
+            <button class="exam-btn btn-bepc" onclick="window.location.href='resultats_bepc.html'">
+                <i class="fas fa-file-alt"></i>
+                Résultat BEPC Blanc
+            </button>
+        </div>
+        
+        <a href="page_acceuil.html" class="back-btn">
+            <i class="fas fa-arrow-left"></i>
+            Retour à l'accueil
+        </a>
+        
+        <div class="footer">
+            <p>Lycée d'Excellence Essassa &copy; 2024</p>
+        </div>
+    </div>
+</body>
+</html>
